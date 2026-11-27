@@ -1,0 +1,6 @@
+# Ignore files
+*.png
+*.jpg
+*.jpeg
+*.gif
+/9*/
